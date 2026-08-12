@@ -1,0 +1,152 @@
+{
+  "hero": {
+    "titlePrefix": "Building",
+    "titleHighlight": "Intelligence To Power",
+    "titleSuffix": "Scalable Innovation",
+    "description": "METATECH delivers custom software engineering, advanced AI solutions, data engineering, and tech staff augmentation to empower scalable, high-impact digital transformation.",
+    "ctaText": "Book for Demo",
+    "videoUrl": "#",
+    "backdropWatermark": "METATECH"
+  },
+  "partners": {
+    "titlePrefix": "Trusting partners to create sustainable",
+    "titleHighlight": "tech future.",
+    "logos": [
+      { "id": "databricks", "name": "Databricks", "logoText": "databricks" },
+      { "id": "google-cloud", "name": "Google Cloud", "logoText": "Google Cloud" },
+      { "id": "uipath", "name": "UiPath", "logoText": "UiPath" },
+      { "id": "alteryx", "name": "Alteryx", "logoText": "alteryx" },
+      { "id": "figma", "name": "Figma", "logoText": "Figma" },
+      { "id": "aws", "name": "AWS", "logoText": "AWS" }
+    ]
+  },
+  "strategicPillars": {
+    "sectionTag": "Pillars",
+    "mainHeading": "Engineering business solutions through three strategic pillars",
+    "subHeading": "AI-powered delivery combining intelligent software engineering, data-driven insight, and elite talent to accelerate scale, quality, and competitive advantage.",
+    "categories": [
+      {
+        "id": "data-ai",
+        "tabLabel": "Data + AI",
+        "number": "01",
+        "title": "Data + AI Settings Innovation",
+        "description": "Our Data + AI services combine engineering excellence, advanced analytics, and strategic implementation to empower scalable data-driven insight, predictive modeling, and intelligent systems that turn raw data into a strategic business asset.",
+        "ctaText": "Explore Data",
+        "cards": [
+          {
+            "id": "card-1",
+            "title": "Data Integrity First",
+            "description": "We design and build accurate data pipelines, clean architecture, and reliable data lakes to serve as the ironclad foundation for all your artificial intelligence initiatives."
+          },
+          {
+            "id": "card-2",
+            "title": "Workflows Before Automation",
+            "description": "Streamlining processes and organizing data inputs first ensures that AI automation targets high-yield bottlenecks effectively."
+          },
+          {
+            "id": "card-3",
+            "title": "Governance With Same Standard",
+            "description": "Enterprise-wide compliance, data encryption, and access controls applied uniformly across cloud and on-prem assets."
+          }
+        ]
+      },
+      {
+        "id": "custom-software",
+        "tabLabel": "Custom Software",
+        "number": "02",
+        "title": "Custom Software Engineering",
+        "description": "Tailor-made software engineering solutions crafted to address complex enterprise bottlenecks, build resilient SaaS products, and drive operational efficiency with modern architecture.",
+        "ctaText": "Explore Solutions",
+        "cards": [
+          {
+            "id": "card-4",
+            "title": "Scalable Microservices",
+            "description": "Decoupled cloud architecture designed to handle peak user loads seamlessly with high availability."
+          },
+          {
+            "id": "card-5",
+            "title": "Modern Frontend UX",
+            "description": "Ultra-responsive, accessible user interfaces built with React, Next.js, and cutting-edge web design frameworks."
+          },
+          {
+            "id": "card-6",
+            "title": "Continuous Delivery Pipeline",
+            "description": "Automated testing, staging, and deployment workflows for fast release cycles."
+          }
+        ]
+      },
+      {
+        "id": "tech-staffing",
+        "tabLabel": "Tech Staffing",
+        "number": "03",
+        "title": "Tech Staff Augmentation",
+        "description": "Instantly scale your engineering team with top 1% software developers, data scientists, and DevOps specialists dedicated to accelerating your product roadmap.",
+        "ctaText": "Explore Talent",
+        "cards": [
+          {
+            "id": "card-7",
+            "title": "Senior Dedicated Engineers",
+            "description": "Hand-picked engineers ready to embed directly into your existing agile squads and workflows."
+          },
+          {
+            "id": "card-8",
+            "title": "Flexible Squad Scaling",
+            "description": "Ramp up or scale down resources dynamically based on project milestones and engineering priorities."
+          },
+          {
+            "id": "card-9",
+            "title": "Global Timezone Alignment",
+            "description": "Seamless real-time communication and overlap with US, European, and Asian business hours."
+          }
+        ]
+      }
+    ]
+  },
+  "spotlightFeature": {
+    "brandLogo": "AmICredible",
+    "title": "An AI-powered credibility checking platform",
+    "description": "An intelligent solution designed to analyze, assess, and validate credibility across content, sources, and data-driven assets with speed, accuracy, and depth.",
+    "ctaText": "Explore now →",
+    "ctaUrl": "#",
+    "imageMockup": "/src/assets/amicredible-device.jpg"
+  },
+  "techSpectrum": {
+    "sectionTag": "Tech Spectrum",
+    "title": "Built With Modern Technologies",
+    "description": "We use modern technology stacks for design, code and high-performance software systems. Our team is constantly researching and adopting tools to build groundbreaking solutions.",
+    "technologies": [
+      { "name": "React", "category": "Frontend", "icon": "react", "color": "#61DAFB" },
+      { "name": "NEXT.js", "category": "Frontend", "icon": "nextjs", "color": "#000000" },
+      { "name": "Tailwind CSS", "category": "Frontend", "icon": "tailwind", "color": "#38BDF8" },
+      { "name": "TypeScript", "category": "Language", "icon": "typescript", "color": "#3178C6" },
+      { "name": "Angular", "category": "Frontend", "icon": "angular", "color": "#DD0031" },
+      { "name": "Vue.js", "category": "Frontend", "icon": "vue", "color": "#4FC08D" },
+      { "name": "Go", "category": "Backend", "icon": "go", "color": "#00ADD8" },
+      { "name": "Python", "category": "Backend / AI", "icon": "python", "color": "#3776AB" },
+      { "name": "Node.js", "category": "Backend", "icon": "nodejs", "color": "#339933" },
+      { "name": "Fast API", "category": "Backend", "icon": "fastapi", "color": "#009688" },
+      { "name": "Ruby", "category": "Backend", "icon": "ruby", "color": "#CC342D" },
+      { "name": "PHP", "category": "Backend", "icon": "php", "color": "#777BB4" },
+      { "name": "Django", "category": "Backend", "icon": "django", "color": "#092E20" },
+      { "name": "Laravel", "category": "Backend", "icon": "laravel", "color": "#FF2D20" },
+      { "name": "Flutter", "category": "Mobile", "icon": "flutter", "color": "#02569B" },
+      { "name": "MySQL", "category": "Database", "icon": "mysql", "color": "#4479A1" },
+      { "name": "MongoDB", "category": "Database", "icon": "mongodb", "color": "#47A248" },
+      { "name": "HTML5", "category": "Frontend", "icon": "html5", "color": "#E34F26" }
+    ]
+  },
+  "footer": {
+    "brand": "METATECH",
+    "copyright": "© 2026 METATECH All Rights Reserved.",
+    "links": [
+      { "title": "Terms of Use", "url": "#" },
+      { "title": "Privacy Policy", "url": "#" }
+    ],
+    "socials": [
+      { "platform": "LinkedIn", "url": "#" },
+      { "platform": "YouTube", "url": "#" },
+      { "platform": "Instagram", "url": "#" },
+      { "platform": "Facebook", "url": "#" }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+# Redirect API requests to Netlify Serverless Function or external backend
+/api/*    /.netlify/functions/api/:splat    200
+
+# Single Page App routing rule for React Router
+/*        /index.html                        200
